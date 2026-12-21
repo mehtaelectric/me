@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mehta Electric Store | Electrical Goods, Lighting & Appliances in Karnal</title>
+  <meta name="description" content="Mehta Electric Store at Shop No. 8, Radha Swami Market, Model Town, Karnal. Authorized dealer for LED lights, wires, cables, modular switches, fans, and home appliances." />
+
+  <!-- Google Fonts: Great Vibes & Cormorant Garamond (for Monotype Corsiva look across all devices) + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+
+  <!-- LocalBusiness Schema for Google Search & Maps SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HardwareStore",
+    "name": "Mehta Electric Store",
+    "telephone": "+919812017771",
+    "hasMap": "https://maps.app.goo.gl/22iBqxtZFQvB9EQDA",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 29.6983639,
+      "longitude": 76.9959573
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop No. 8, Radha Swami Market, Model Town",
+      "addressLocality": "Karnal",
+      "addressRegion": "Haryana",
+      "postalCode": "132001",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-black: #060608;
+      --bg-dark: #0e0e12;
+      --bg-card: #15151b;
+      --bg-card-hover: #1c1c24;
+      --border-dark: #25252e;
+      --primary: #facc15;
+      --primary-glow: rgba(250, 204, 21, 0.35);
+      --primary-hover: #eab308;
+      --text-main: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --open-green: #22c55e;
+      --closed-red: #ef4444;
+      --script-font: "Monotype Corsiva", "Great Vibes", "Cormorant Garamond", cursive;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-black);
+      color: var(--text-main);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* Monotype Corsiva Calligraphic Headings & Brand Title */
+    h1, h2, .logo {
+      font-family: var(--script-font);
+      font-weight: 400;
+    }
+
+    h3, h4, .trust-item strong {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 700;
+    }
+
+    /* Keyframe Animations */
+    @keyframes pulseGlow {
+      0%, 100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.45;
+      }
+      50% {
+        transform: translate(-50%, -50%) scale(1.18);
+        opacity: 0.75;
+      }
+    }
+
+    @keyframes shimmerText {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes floatBolt {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-4px) rotate(6deg); }
+    }
+
+    @keyframes statusBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Scroll Reveal Classes */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Top Announcement Bar */
+    .top-bar {
+      background: #111116;
+      border-bottom: 1px solid var(--border-dark);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding: 0.55rem 1.5rem;
+    }
+
+    .top-bar-inner {
+      max-width: 1150px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .top-bar a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+
+    .top-bar a:hover {
+      opacity: 0.8;
+    }
+
+    /* Live Store Status Pill */
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.22rem 0.75rem;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-dark);
+    }
+
+    .status-pill.is-open {
+      color: var(--open-green);
+      background: rgba(34, 197, 94, 0.12);
+      border-color: rgba(34, 197, 94, 0.35);
+    }
+
+    .status-pill.is-closed {
+      color: var(--closed-red);
+      background: rgba(239, 68, 68, 0.12);
+      border-color: rgba(239, 68, 68, 0.35);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      animation: statusBlink 1.6s infinite;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: rgba(6, 6, 8, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-dark);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 2.15rem;
+      color: var(--text-main);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      line-height: 1.1;
+    }
+
+    .logo-bolt {
+      display: inline-block;
+      font-size: 1.4rem;
+      animation: floatBolt 2.8s ease-in-out infinite;
+    }
+
+    .logo span {
+      color: var(--primary);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      position: relative;
+      transition: color 0.25s;
+    }
+
+    nav a:not(.nav-cta)::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: var(--primary);
+      transition: width 0.25s ease;
+    }
+
+    nav a:not(.nav-cta):hover {
+      color: var(--text-main);
+    }
+
+    nav a:not(.nav-cta):hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #09090b !important;
+      padding: 0.55rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 700 !important;
+      transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 18px var(--primary-glow);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-dark);
+      color: var(--text-main);
+      font-size: 1.4rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Hero Section with Ambient Animated Orb */
+    .hero {
+      position: relative;
+      text-align: center;
+      padding: 6rem 1.5rem 5.5rem;
+      border-bottom: 1px solid var(--border-dark);
+      overflow: hidden;
+    }
+
+    .hero-glow {
+      position: absolute;
+      top: 35%;
+      left: 50%;
+      width: 520px;
+      height: 520px;
+      background: radial-gradient(circle, rgba(250, 204, 21, 0.16) 0%, rgba(250, 204, 21, 0) 70%);
+      pointer-events: none;
+      animation: pulseGlow 6s ease-in-out infinite;
+      z-index: 0;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.1);
+      color: var(--primary);
+      padding: 0.45rem 1.15rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      backdrop-filter: blur(6px);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 6.5vw, 4.6rem);
+      max-width: 900px;
+      margin: 0 auto 1.15rem;
+      line-height: 1.18;
+      padding: 0 0.5rem;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #facc15, #fef08a, #eab308, #facc15);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerText 5s ease infinite;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 2.4rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--primary);
+      color: #09090b;
+      padding: 0.95rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s, background 0.2s;
+    }
+
+    .btn:hover {
+      background: var(--primary-hover);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px var(--primary-glow);
+    }
+
+    .btn-outline {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border-dark);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Trust Metrics Strip */
+    .trust-strip {
+      background: var(--bg-dark);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 2.25rem 1.5rem;
+    }
+
+    .trust-grid {
+      max-width: 1150px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      text-align: center;
+    }
+
+    .trust-item {
+      padding: 0.5rem;
+      transition: transform 0.25s;
+    }
+
+    .trust-item:hover {
+      transform: translateY(-3px);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 1.85rem;
+      color: var(--primary);
+    }
+
+    .trust-item span {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Shared Section Styling */
+    section {
+      padding: 5.5rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+
+    .section-tag {
+      display: block;
+      text-align: center;
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: clamp(2.4rem, 4.5vw, 3.2rem);
+      color: var(--text-main);
+      margin-bottom: 0.65rem;
+      line-height: 1.15;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 3.5rem;
+      color: var(--text-muted);
+    }
+
+    /* Products Grid */
+    .products {
+      background: var(--bg-black);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      padding: 2rem;
+      border-radius: 14px;
+      border: 1px solid var(--border-dark);
+      border-top: 3px solid var(--primary);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(250, 204, 21, 0.55);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6), 0 0 20px rgba(250, 204, 21, 0.08);
+    }
+
+    .card-icon {
+      font-size: 2.2rem;
+      margin-bottom: 0.85rem;
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover .card-icon {
+      transform: scale(1.15) rotate(-4deg);
+    }
+
+    .card h3 {
+      color: var(--text-main);
+      margin-bottom: 0.6rem;
+      font-size: 1.45rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .mini-tag {
+      font-size: 0.78rem;
+      background: var(--bg-black);
+      color: var(--text-muted);
+      padding: 0.28rem 0.65rem;
+      border-radius: 5px;
+      border: 1px solid var(--border-dark);
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .card:hover .mini-tag {
+      border-color: #363642;
+      color: #d4d4d8;
+    }
+
+    /* Services Section */
+    .services {
+      background: var(--bg-dark);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dark);
+      padding: 1.85rem;
+      border-radius: 12px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .service-box:hover {
+      transform: translateY(-5px);
+      border-color: var(--primary);
+    }
+
+    .service-box h3 {
+      color: var(--primary);
+      font-size: 1.38rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .service-box p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Infinite Marquee Brands Banner */
+    .brands {
+      padding: 4rem 0;
+      background: var(--bg-black);
+      border-bottom: 1px solid var(--border-dark);
+      overflow: hidden;
+    }
+
+    .marquee-wrapper {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      margin-top: 2.25rem;
+      mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 1.25rem;
+      width: max-content;
+      animation: marqueeScroll 26s linear infinite;
+    }
+
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .brand-tag {
+      background: var(--bg-card);
+      color: var(--text-main);
+      padding: 0.85rem 1.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border-dark);
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      white-space: nowrap;
+      transition: border-color 0.25s, color 0.25s, transform 0.25s;
+    }
+
+    .brand-tag:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: scale(1.04);
+    }
+
+    /* About & Guarantee */
+    .about {
+      background: var(--bg-dark);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.75rem;
+      align-items: center;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      margin-bottom: 1.15rem;
+      font-size: 1.02rem;
+    }
+
+    .highlight-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dark);
+      padding: 2.35rem;
+      border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .highlight-box h3 {
+      color: var(--primary);
+      font-size: 1.65rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .highlight-box ul {
+      list-style: none;
+    }
+
+    .highlight-box li {
+      margin-bottom: 0.9rem;
+      padding-left: 1.75rem;
+      position: relative;
+      color: var(--text-main);
+      transition: transform 0.2s;
+    }
+
+    .highlight-box li:hover {
+      transform: translateX(5px);
+    }
+
+    .highlight-box li::before {
+      content: "⚡";
+      position: absolute;
+      left: 0;
+    }
+
+    /* Payment & GST Billing Section */
+    .payments {
+      background: var(--bg-black);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 4.5rem 1.5rem;
+    }
+
+    .payment-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .pay-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dark);
+      border-radius: 12px;
+      padding: 1.5rem 1.25rem;
+      text-align: center;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .pay-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .pay-icon {
+      font-size: 1.9rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .pay-card h3 {
+      color: var(--text-main);
+      font-size: 1.3rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .pay-card p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    /* Customer Reviews */
+    .reviews {
+      background: var(--bg-dark);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dark);
+      padding: 1.85rem;
+      border-radius: 12px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(250, 204, 21, 0.35);
+    }
+
+    .stars {
+      color: var(--primary);
+      font-size: 1.05rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: 2px;
+    }
+
+    .review-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+      font-style: italic;
+    }
+
+    .reviewer {
+      font-weight: 700;
+      color: var(--text-main);
+      font-size: 0.9rem;
+    }
+
+    /* FAQ Accordion */
+    .faq {
+      background: var(--bg-black);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    details {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dark);
+      border-radius: 10px;
+      padding: 1.2rem 1.5rem;
+      transition: border-color 0.25s;
+    }
+
+    details[open] {
+      border-color: rgba(250, 204, 21, 0.45);
+    }
+
+    summary {
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 700;
+      font-size: 1.22rem;
+      color: var(--text-main);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::after {
+      content: "+";
+      color: var(--primary);
+      font-size: 1.4rem;
+      font-weight: 700;
+      transition: transform 0.25s ease;
+    }
+
+    details[open] summary::after {
+      transform: rotate(45deg);
+    }
+
+    details p {
+      color: var(--text-muted);
+      margin-top: 0.85rem;
+      font-size: 0.95rem;
+    }
+
+    /* Contact & Store Info */
+    .contact {
+      background: var(--bg-dark);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .info-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dark);
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .info-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .info-icon {
+      font-size: 2.1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .info-card h3 {
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+      font-size: 1.4rem;
+    }
+
+    .info-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .copy-addr-btn {
+      margin-top: 0.85rem;
+      background: var(--bg-black);
+      color: var(--primary);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      padding: 0.42rem 0.95rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .copy-addr-btn:hover {
+      background: var(--primary);
+      color: #09090b;
+    }
+
+    .phone-link {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.15rem;
+      display: inline-block;
+      margin-bottom: 0.25rem;
+      transition: color 0.2s;
+    }
+
+    .phone-link:hover {
+      color: var(--primary);
+    }
+
+    .map-box {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      margin-bottom: 2.5rem;
+      background: var(--bg-card);
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 380px;
+      border: 0;
+      display: block;
+    }
+
+    .action-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    /* Footer */
+    footer {
+      background: #040405;
+      border-top: 1px solid var(--border-dark);
+      color: var(--text-muted);
+      padding: 3.5rem 1.5rem 2rem;
+      font-size: 0.92rem;
+    }
+
+    .footer-grid {
+      max-width: 1150px;
+      margin: 0 auto 2.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+
+    .footer-col h4 {
+      color: var(--text-main);
+      margin-bottom: 0.85rem;
+      font-size: 1.3rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col li {
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-col a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-col a:hover {
+      color: var(--primary);
+    }
+
+    .footer-bottom {
+      max-width: 1150px;
+      margin: 0 auto;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-dark);
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-dark);
+        border-bottom: 1px solid var(--border-dark);
+        padding: 1.25rem 1.5rem;
+        gap: 1rem;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Info Bar with Live Store Status -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>📍 Shop No. 8, Radha Swami Market, Model Town, Karnal</span>
+      <div class="top-bar-right">
+        <span id="top-status-badge" class="status-pill">
+          <span class="status-dot"></span>
+          <span id="top-status-text">Checking hours...</span>
+        </span>
+        <span>📞 <a href="tel:+919812017771">+91 98120-17771</a></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo"><span class="logo-bolt">⚡</span> Mehta <span>Electric Store</span></a>
+      <button class="menu-toggle" onclick="document.getElementById('nav-menu').classList.toggle('active')" aria-label="Toggle Menu">☰</button>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#products">Products</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#brands">Brands</a></li>
+          <li><a href="#payments">Payments</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact" class="nav-cta">Visit Store</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-content reveal">
+      <div class="hero-badge">Authorized Electrical Store • Model Town, Karnal</div>
+      <h1>Complete <span class="gradient-text">Electrical & Lighting</span> Solutions Under One Roof</h1>
+      <p>Trusted by homeowners, builders, and businesses across Karnal for 100% genuine wires, LED lighting, modular switches, fans, and home appliances.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn">Explore Product Range</a>
+        <a href="tel:+919812017771" class="btn btn-outline">📞 Call 98120-17771</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Strip -->
+  <div class="trust-strip">
+    <div class="trust-grid reveal">
+      <div class="trust-item">
+        <strong>100% Genuine</strong>
+        <span>ISI-Marked Branded Products</span>
+      </div>
+      <div class="trust-item">
+        <strong>GST Billing</strong>
+        <span>Official Warranty & Invoices</span>
+      </div>
+      <div class="trust-item">
+        <strong>Full Stock</strong>
+        <span>Retail & Complete House Wiring</span>
+      </div>
+      <div class="trust-item">
+        <strong>Karnal Local</strong>
+        <span>Prime Model Town Location</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Products Section -->
+  <section id="products" class="products">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-tag">Our Catalog</span>
+        <h2 class="section-title">Electrical Products We Stock</h2>
+        <p class="section-subtitle">Everything required for new home construction, renovation, commercial offices, and everyday household maintenance.</p>
+      </div>
+      <div class="grid">
+        <div class="card reveal">
+          <div class="card-icon">💡</div>
+          <h3>LED Lights & Decorative Fixtures</h3>
+          <p>Energy-efficient indoor and outdoor lighting solutions for homes, showrooms, and offices.</p>
+          <div class="card-tags">
+            <span class="mini-tag">LED Bulbs & Tubes</span>
+            <span class="mini-tag">Panel Lights</span>
+            <span class="mini-tag">COB & Strip Lights</span>
+            <span class="mini-tag">Flood Lights</span>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🔌</div>
+          <h3>Wires, Cables & Protection</h3>
+          <p>Heavy-duty fire-retardant wiring and circuit protection built for maximum electrical safety.</p>
+          <div class="card-tags">
+            <span class="mini-tag">FR House Wires</span>
+            <span class="mini-tag">Armoured Cables</span>
+            <span class="mini-tag">MCBs & RCCBs</span>
+            <span class="mini-tag">DB Boxes</span>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🎛️</div>
+          <h3>Modular Switches & Plates</h3>
+          <p>Modern, durable switches, sockets, and designer cover plates to match any interior style.</p>
+          <div class="card-tags">
+            <span class="mini-tag">Modular Switches</span>
+            <span class="mini-tag">Fan Regulators</span>
+            <span class="mini-tag">USB Sockets</span>
+            <span class="mini-tag">Metal Boxes</span>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🌀</div>
+          <h3>Fans & Air Cooling</h3>
+          <p>High-air-delivery fans and coolers engineered for low power consumption and silent operation.</p>
+          <div class="card-tags">
+            <span class="mini-tag">BLDC Ceiling Fans</span>
+            <span class="mini-tag">Exhaust Fans</span>
+            <span class="mini-tag">Wall & Pedestal Fans</span>
+            <span class="mini-tag">Air Coolers</span>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🔥</div>
+          <h3>Home & Kitchen Appliances</h3>
+          <p>Everyday electrical appliances backed by reliable manufacturer service networks across Karnal.</p>
+          <div class="card-tags">
+            <span class="mini-tag">Water Geysers</span>
+            <span class="mini-tag">Room Heaters</span>
+            <span class="mini-tag">Electric Irons</span>
+            <span class="mini-tag">Mixer Grinders</span>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">🛠️</div>
+          <h3>Conduit Pipes & Fitting Accessories</h3>
+          <p>ISI-grade fitting essentials, junction boxes, and power accessories for neat electrical installations.</p>
+          <div class="card-tags">
+            <span class="mini-tag">PVC Conduit Pipes</span>
+            <span class="mini-tag">Junction Boxes</span>
+            <span class="mini-tag">Extension Boards</span>
+            <span class="mini-tag">Holders & Plugs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-tag">How We Help</span>
+        <h2 class="section-title">Store Services & Support</h2>
+        <p class="section-subtitle">More than just a retail counter—we support your entire electrical requirement from start to finish.</p>
+      </div>
+      <div class="service-grid">
+        <div class="service-box reveal">
+          <h3>🏠 New House Wiring Supply</h3>
+          <p>Complete material supply from underground PVC conduits and main cables to final switchboards and lighting.</p>
+        </div>
+        <div class="service-box reveal">
+          <h3>🏢 Commercial & Office Orders</h3>
+          <p>Bulk electrical fittings, panel lighting, and power distribution gear for shops, offices, and clinics.</p>
+        </div>
+        <div class="service-box reveal">
+          <h3>📞 Quick Phone Order Packing</h3>
+          <p>Call us at +91 98120-17771 with your required items so we can confirm stock and keep your order ready for pickup.</p>
+        </div>
+        <div class="service-box reveal">
+          <h3>🛡️ Hassle-Free Warranty Assistance</h3>
+          <p>Full support for manufacturer warranty claims and replacements on lights, fans, switches, and appliances.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands Marquee Section -->
+  <section id="brands" class="brands">
+    <div class="container reveal">
+      <span class="section-tag">Trusted Partners</span>
+      <h2 class="section-title">Leading Brands Available</h2>
+      <p class="section-subtitle" style="margin-bottom: 0;">We deal exclusively in authentic, ISI-certified electrical brands known for safety and performance.</p>
+    </div>
+    <div class="marquee-wrapper">
+      <div class="marquee-track">
+        <span class="brand-tag">Havells</span>
+        <span class="brand-tag">Anchor by Panasonic</span>
+        <span class="brand-tag">Polycab</span>
+        <span class="brand-tag">Philips</span>
+        <span class="brand-tag">Crompton</span>
+        <span class="brand-tag">Syska</span>
+        <span class="brand-tag">Bajaj</span>
+        <span class="brand-tag">Orient Electric</span>
+        <span class="brand-tag">Finolex</span>
+        <!-- Duplicate set for seamless infinite scrolling -->
+        <span class="brand-tag">Havells</span>
+        <span class="brand-tag">Anchor by Panasonic</span>
+        <span class="brand-tag">Polycab</span>
+        <span class="brand-tag">Philips</span>
+        <span class="brand-tag">Crompton</span>
+        <span class="brand-tag">Syska</span>
+        <span class="brand-tag">Bajaj</span>
+        <span class="brand-tag">Orient Electric</span>
+        <span class="brand-tag">Finolex</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Guarantee -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-text reveal">
+        <span class="section-tag" style="text-align: left;">About Us</span>
+        <h2 class="section-title" style="text-align: left;">Why Karnal Trusts Mehta Electric Store</h2>
+        <p>
+          Located conveniently at Shop No. 8, Radha Swami Market in Model Town, <strong>Mehta Electric Store</strong> has built a strong reputation for honesty, genuine electrical stock, and dependable customer service.
+        </p>
+        <p>
+          Electrical safety starts with authentic materials. We never compromise on wire gauge, ISI standards, or brand authenticity—giving families and businesses complete peace of mind.
+        </p>
+      </div>
+      <div class="highlight-box reveal">
+        <h3>The Mehta Electric Guarantee</h3>
+        <ul>
+          <li>100% Original Products in Sealed Company Packaging</li>
+          <li>Proper GST Invoice for Home & Business Purchases</li>
+          <li>Wide Ready Stock — No Long Waiting Times</li>
+          <li>Guidance on Load Calculation & Lighting Selection</li>
+          <li>Dedicated After-Sales & Warranty Support</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Payment & Billing Modes -->
+  <section id="payments" class="payments">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-tag">Easy Checkout</span>
+        <h2 class="section-title">Accepted Payments & GST Billing</h2>
+        <p class="section-subtitle">Flexible payment options and transparent tax invoicing for both retail and commercial buyers.</p>
+      </div>
+      <div class="payment-grid">
+        <div class="pay-card reveal">
+          <div class="pay-icon">📱</div>
+          <h3>UPI & QR Scan</h3>
+          <p>Google Pay, PhonePe, Paytm & all BHIM UPI apps</p>
+        </div>
+        <div class="pay-card reveal">
+          <div class="pay-icon">💳</div>
+          <h3>Debit & Credit Cards</h3>
+          <p>All major Visa, Mastercard & RuPay cards accepted</p>
+        </div>
+        <div class="pay-card reveal">
+          <div class="pay-icon">🏦</div>
+          <h3>Bank Transfer & Cash</h3>
+          <p>NEFT / RTGS / IMPS for bulk orders & cash counter</p>
+        </div>
+        <div class="pay-card reveal">
+          <div class="pay-icon">🧾</div>
+          <h3>GST Input Invoices</h3>
+          <p>Valid B2B GST billing for offices, shops & builders</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="reviews">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-tag">Customer Feedback</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Feedback from homeowners and businesses across Karnal.</p>
+      </div>
+      <div class="review-grid">
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Purchased complete house wiring, modular switches, and LED panel lights from Mehta Electric Store. Genuine Polycab and Havells stock with proper billing."</p>
+          <div class="reviewer">— Rajesh Sharma, Model Town, Karnal</div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Very polite behavior and complete variety under one roof. I called ahead with my required items and everything was packed and ready when I arrived."</p>
+          <div class="reviewer">— Amit Verma, Sector 13, Karnal</div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Best shop in Radha Swami Market for ceiling fans, geysers, and home lighting. They also helped quickly with a warranty replacement."</p>
+          <div class="reviewer">— Gurpreet Singh, Karnal</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-tag">Common Questions</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Quick answers before you visit or call our store.</p>
+      </div>
+      <div class="faq-list reveal">
+        <details>
+          <summary>Do you provide GST bills and manufacturer warranty?</summary>
+          <p>Yes, every product sold at Mehta Electric Store comes with a proper GST invoice and official brand warranty.</p>
+        </details>
+        <details>
+          <summary>Can I call ahead to check if an item is in stock?</summary>
+          <p>Yes! Call +91 98120-17771 during store hours so we can confirm product availability and keep your order ready for pickup.</p>
+        </details>
+        <details>
+          <summary>Do you supply complete material for new house construction?</summary>
+          <p>Yes, we stock everything from PVC conduit pipes, junction boxes, and house wires to MCB boxes, modular switches, fans, and LED lights.</p>
+        </details>
+        <details>
+          <summary>What payment methods are accepted at the store?</summary>
+          <p>We accept UPI (Google Pay, PhonePe, Paytm), Debit/Credit Cards, NEFT/RTGS bank transfers, and Cash, with full GST invoicing.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Visit Mehta Electric Store</h2>
+        <p class="section-subtitle">Walk into our store in Model Town or call us directly.</p>
+      </div>
+      
+      <div class="contact-grid">
+        <div class="info-card reveal">
+          <div class="info-icon">📍</div>
+          <h3>Store Address</h3>
+          <p>Shop No. 8, Radha Swami Market,<br>Model Town, Karnal, Haryana 132001</p>
+          <button type="button" class="copy-addr-btn" id="copy-addr-btn" onclick="copyStoreAddress()">
+            📋 Copy Shop Address
+          </button>
+        </div>
+        <div class="info-card reveal">
+          <div class="info-icon">📞</div>
+          <h3>Store Phone</h3>
+          <p>
+            <a href="tel:+919812017771" class="phone-link">+91 98120-17771</a><br>
+            Call us during store hours
+          </p>
+        </div>
+        <div class="info-card reveal">
+          <div class="info-icon">🕒</div>
+          <h3>Opening Hours</h3>
+          <div style="margin-bottom: 0.6rem;">
+            <span id="card-status-badge" class="status-pill">
+              <span class="status-dot"></span>
+              <span id="card-status-text">Checking hours...</span>
+            </span>
+          </div>
+          <p>Mon – Sat: 9:00 AM – 8:00 PM<br>Sunday: 10:00 AM – 6:00 PM</p>
+        </div>
+      </div>
+
+      <!-- Official Embedded Google Map -->
+      <div class="map-box reveal">
+        <iframe
+          title="Mehta Electric Store Location Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3465.738376416526!2d76.9959573!3d29.6983639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390e701d82024cbf%3A0x60df63209efecc5e!2sMehta%20Electric%20Store!5e0!3m2!1sen!2sin!4v1797841182814!5m2!1sen!2sin"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+
+      <div class="action-buttons reveal">
+        <a href="tel:+919812017771" class="btn">
+          📞 Call Store Now
+        </a>
+        <a href="https://maps.app.goo.gl/22iBqxtZFQvB9EQDA" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          🗺️ Open in Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>⚡ Mehta Electric Store</h4>
+        <p>Your trusted electrical destination in Model Town, Karnal for genuine wires, lighting, fans, switches, and home appliances.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#services">Store Services</a></li>
+          <li><a href="#brands">Authorized Brands</a></li>
+          <li><a href="#payments">Payments & GST</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul>
+          <li>Shop No. 8, Radha Swami Market, Model Town, Karnal, Haryana</li>
+          <li>Phone: <a href="tel:+919812017771">+91 98120-17771</a></li>
+          <li>Mon–Sat: 9:00 AM – 8:00 PM</li>
+          <li>Sun: 10:00 AM – 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Mehta Electric Store, Karnal. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts: Mobile Menu Auto-Close + Live IST Store Hours + Copy Address + Scroll Reveal -->
+  <script>
+    // Close mobile hamburger menu when any link is selected or when tapping outside
+    const navMenu = document.getElementById("nav-menu");
+    const menuToggle = document.querySelector(".menu-toggle");
+
+    document.querySelectorAll("#nav-menu a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("active");
+      });
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!navMenu.contains(e.target) && !menuToggle.contains(e.target)) {
+        navMenu.classList.remove("active");
+      }
+    });
+
+    // Live IST Store Hours (Mon-Sat 9am-8pm, Sun 10am-6pm)
+    function updateStoreStatus() {
+      const now = new Date();
+      const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+      const ist = new Date(utc + (3600000 * 5.5));
+
+      const day = ist.getDay(); // 0 = Sunday, 1-6 = Mon-Sat
+      const minutes = ist.getHours() * 60 + ist.getMinutes();
+
+      let isOpen = false;
+      let statusLabel = "";
+
+      if (day === 0) {
+        if (minutes >= 600 && minutes < 1080) {
+          isOpen = true;
+          statusLabel = "Open Now • Closes 6:00 PM";
+        } else if (minutes < 600) {
+          statusLabel = "Closed • Opens Today 10:00 AM";
+        } else {
+          statusLabel = "Closed • Opens Mon 9:00 AM";
+        }
+      } else {
+        if (minutes >= 540 && minutes < 1200) {
+          isOpen = true;
+          statusLabel = "Open Now • Closes 8:00 PM";
+        } else if (minutes < 540) {
+          statusLabel = "Closed • Opens Today 9:00 AM";
+        } else {
+          const nextOpen = day === 6 ? "Sun 10:00 AM" : "Tomorrow 9:00 AM";
+          statusLabel = `Closed • Opens ${nextOpen}`;
+        }
+      }
+
+      const badges = [
+        { pill: document.getElementById("top-status-badge"), text: document.getElementById("top-status-text") },
+        { pill: document.getElementById("card-status-badge"), text: document.getElementById("card-status-text") }
+      ];
+
+      badges.forEach(({ pill, text }) => {
+        if (!pill || !text) return;
+        pill.classList.remove("is-open", "is-closed");
+        pill.classList.add(isOpen ? "is-open" : "is-closed");
+        text.textContent = statusLabel;
+      });
+    }
+
+    updateStoreStatus();
+    setInterval(updateStoreStatus, 60000);
+
+    // Copy Store Address to Clipboard
+    function copyStoreAddress() {
+      const address = "Mehta Electric Store, Shop No. 8, Radha Swami Market, Model Town, Karnal, Haryana 132001";
+      const btn = document.getElementById("copy-addr-btn");
+      navigator.clipboard.writeText(address).then(() => {
+        btn.textContent = "✓ Address Copied!";
+        setTimeout(() => {
+          btn.textContent = "📋 Copy Shop Address";
+        }, 2500);
+      });
+    }
+
+    // Scroll Reveal Animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add("visible");
+          }, index * 60);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+
+</body>
+</html>
+
+
